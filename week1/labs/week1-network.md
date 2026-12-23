@@ -1,54 +1,29 @@
+## HTTP Request and Response Investigation
 
-# Week 1 - Network Investigation
+### Request structure
 
-## 1. What is HTTP?
+An HTTP request contains:
+- **Method:** Specifies the requested action, such as GET or POST.
+- **URL:** Identifies the resource being requested.
+- **Headers:** Provide additional information about the request.
+- **Body:** Contains data sent to the server, when applicable.
 
-HTTP stands for Hypertext Transfer Protocol.
-It is a communication protocol that allows
-clients and servers to exchange information.
+### Response structure
 
-## 2. What is localhost?
+An HTTP response contains:
+- **Status code:** Indicates the result of the request.
+- **Headers:** Provide information about the response.
+- **Body:** Contains the returned data.
 
-Localhost refers to the computer currently
-being used. It allows applications running
-on the same computer to communicate.
+### TaskFlow API observations
 
-## 3. What is a port?
+During testing with Postman:
 
-A port is a logical communication endpoint
-used to direct network traffic to a specific
-application or service.
+1. A GET request to `/` returned HTTP 200.
+2. A GET request to `/health` returned HTTP 200.
+3. A GET request to `/students` returned HTTP 404.
+4. The server returned JSON responses using Node.js's built-in HTTP module.
 
-Our TaskFlow server listens on port 3000.
+### Conclusion
 
-## 4. What happens when a browser sends a request?
-
-1. The browser sends an HTTP request.
-2. Node.js receives the request.
-3. The server checks the request method and URL.
-4. The server processes the request.
-5. The server sends an HTTP response.
-6. The browser displays the response.
-
-## 5. HTTP status codes used in TaskFlow
-
-- 200 OK: Request was successful.
-- 404 Not Found: Requested route does not exist.
-
-## 6. HTTP vs HTTPS
-
-HTTP transfers data without transport encryption.
-HTTPS uses TLS to encrypt communication.
-
-## 7. What is JSON?
-
-JSON stands for JavaScript Object Notation.
-It is a lightweight data format used to
-exchange structured information between
-applications.
-
-## 8. What I learned
-
-I learned how a raw Node.js HTTP server
-receives requests, checks routes, and sends
-JSON responses using the built-in HTTP module.
+This investigation helped me understand how HTTP requests and responses work, how routes are handled by a Node.js server, and how status codes communicate the result of a request.
