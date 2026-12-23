@@ -144,3 +144,31 @@ This is the Week 1 foundation of TaskFlow API. It intentionally uses raw Node.js
 ## Author
 
 TaskFlow API – Week 1 Backend Development Project.
+
+## API Testing with Postman
+
+The TaskFlow API was tested using Postman to verify its HTTP endpoints and responses.
+
+### Test Cases
+
+| Method | Endpoint | Expected Status | Description |
+|---|---|---|---|
+| GET | `/` | 200 OK | Returns the welcome message |
+| GET | `/health` | 200 OK | Checks server health |
+| GET | `/students` | 404 Not Found | Tests an unsupported route |
+
+### Running the API
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Open Postman and send GET requests to:
+
+- `http://localhost:3000/`
+- `http://localhost:3000/health`
+- `http://localhost:3000/students`
+
+The first two requests should return successful JSON responses, while the third should return a JSON 404 response.
