@@ -44,7 +44,7 @@ taskflow-api/
 Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git https://github.com/Redie-tes/GDG_AASTU-Node.js
 ```
 
 Navigate into the project:
