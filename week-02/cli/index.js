@@ -1,5 +1,5 @@
 import { addTask, getAllTasks, completeTask, deleteTask } from './taskStore.js';
-import { filterByStatus, sortByDate, countByStatus, paginate } from '../src/utils/taskHelpers.js';
+import { filterByStatus, sortByDate, countByStatus, paginate } from '../src/taskHelpers.js';
 const args = process.argv.slice(2);
 const command = args[0];
 const parameters = args.slice(1);
