@@ -1,5 +1,5 @@
 import {randomUUID } from 'node:crypto';
-import {readJson, writeJson } from '../src/utils/jsonUtils.js';
+import {readJson, writeJson } from '../src/jsonUtils.js';
 const TASKS_FILE = './data/tasks.json';
 export async function getAllTasks(){
     const tasks = await readJson(TASKS_FILE, []);
